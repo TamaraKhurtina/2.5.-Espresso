@@ -58,4 +58,8 @@ dependencies {
     def hamcrest_version = "1.3"
     androidTestImplementation "androidx.test.uiautomator:uiautomator:$uiautomator_version"
     androidTestImplementation "org.hamcrest:hamcrest-integration:$hamcrest_version"
+
+    // --- Appium и Selenium ---
+    androidTestImplementation 'io.appium:java-client:10.1.1'
+    androidTestImplementation 'org.seleniumhq.selenium:selenium-support:4.42.0'
 }
